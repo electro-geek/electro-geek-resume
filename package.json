@@ -1,6 +1,6 @@
 {
     "name": "electro-geek-resume",
-    "version": "1.0.2",
+    "version": "1.1.0",
     "description": "Terminal resume for Mritunjay Sharma (runs via npx)",
     "bin": {
         "electro-geek-resume": "bin/resume"
@@ -26,5 +26,8 @@
     "bugs": {
         "url": "https://github.com/electro-geek/electro-geek-resume/issues"
     },
-    "homepage": "https://github.com/electro-geek/electro-geek-resume#readme"
+    "homepage": "https://github.com/electro-geek/electro-geek-resume#readme",
+    "dependencies": {
+        "chalk": "^5.6.2"
+    }
 }

@@ -1,0 +1,64 @@
+#!/usr/bin/env node
+
+// Minimal formatting helpers
+const bold = (s) => `\u001b[1m${s}\u001b[22m`;
+const underline = (s) => `\u001b[4m${s}\u001b[24m`;
+const gray = (s) => `\u001b[90m${s}\u001b[39m`;
+
+const resume = `
+${bold("Mritunjay Sharma")}
+Rajasthan, India | +91 6378768400
+Portfolio: https://mritunjay.live/
+Email: mritunjaypandey0789@gmail.com
+LinkedIn: https://linkedin.com/in/electro-geek
+GitHub: https://github.com/electro-geek
+
+${underline("Professional Summary")}
+Backend Engineer with 3+ years of experience building scalable, real-time systems using Python frameworks (FastAPI and Django). Skilled in designing REST APIs, optimizing performance with Redis and Celery, and deploying production-ready services using Docker and Kubernetes. Experienced in WebSockets for real-time communication and integrating LLM-powered modules into backend workflows. Strong ownership mindset with a track record of delivering end-to-end projects while collaborating effectively across teams.
+
+${underline("Technical Skills")}
+Languages: Python, C/C++, Java
+Frameworks: Flask, Django
+ML Frameworks: TensorFlow, PyTorch
+DevOps & Tools: Git, Docker, Kubernetes, Jenkins, Postman, GitHub, GitLab
+Databases: MySQL, PostgreSQL, MongoDB
+
+${underline("Experience")}
+${bold("Backend Engineer | AI Engineer | LivNSense Technologies Pvt Ltd")} — Apr 2024 – Apr 2025
+• Designed and developed backend systems using Django, ensuring scalable architecture for enterprise apps.
+• Optimized PostgreSQL schemas/queries with indexing, triggers, and stored procedures.
+• Built REST APIs and improved performance/data integrity.
+
+${bold("Backend Engineer | Neurabit Solution LLP")} — May 2025 – Present
+• Built microservices with FastAPI & Django, containerized with Docker, scaled on Kubernetes.
+• Developed WebSocket-based real-time data streaming.
+• Integrated AI/LLM modules into workflows for alerts & reporting.
+
+${underline("Internships")}
+${bold("Software Developer | IEEE Young Engineers Program")} — May 2021 – Aug 2021
+• Built IoT-based Remote Healthcare Monitoring System using Arduino IDE & embedded C.
+• Enabled real-time tracking of patient vitals.
+
+${underline("Education")}
+B.E. in Electronics & Communication, Visvesvaraya Technological University — CGPA 7.1 (2018–2022)
+PCM, Rajasthan Board of Secondary Education — CGPA 8.9 (2016–2017)
+
+${underline("Projects")}
+${bold("Real-Time Video Streaming & Incident Detection Platform")} — Jan 2025
+• Built backend in FastAPI to process multi-camera video feeds.
+• WebSockets for real-time inference streaming.
+• Redis + Celery for parallel job management.
+• Deployed on Kubernetes (Azure), added LLM-powered alert summaries.
+
+${bold("Ticket Raising Application")} — May 2021
+• Django + PostgreSQL backend for ticket management with role-based authentication.
+• Built REST APIs with DRF, search/filter for tickets.
+
+${underline("Publications")}
+• Remote Healthcare Monitoring System, IJASI, ISSN: 2582-8436 (Jun 2022)
+• Remote Healthcare Monitoring System, ISBN: 978-93-91535-00-1 (Nov 2021)
+
+${gray("Run `npx electro-geek-resume` to view this resume anytime.")}
+`;
+
+console.log(resume);
